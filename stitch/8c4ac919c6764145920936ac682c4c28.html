@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings and Preferences - BeaconPanel Canary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-variant": "#d3e4fe",
+                      "tertiary-fixed-dim": "#adc6ff",
+                      "on-tertiary-container": "#3980f4",
+                      "primary-fixed": "#dae2fd",
+                      "tertiary": "#000000",
+                      "on-secondary-fixed-variant": "#574500",
+                      "on-secondary": "#ffffff",
+                      "on-surface": "#0b1c30",
+                      "inverse-surface": "#213145",
+                      "secondary-fixed": "#ffe083",
+                      "inverse-primary": "#bec6e0",
+                      "tertiary-container": "#001a42",
+                      "secondary-container": "#fed01b",
+                      "background": "#f8f9ff",
+                      "on-tertiary-fixed-variant": "#004395",
+                      "on-secondary-container": "#6f5900",
+                      "surface-container-low": "#eff4ff",
+                      "secondary-fixed-dim": "#eec200",
+                      "on-error-container": "#93000a",
+                      "on-primary-fixed-variant": "#3f465c",
+                      "tertiary-fixed": "#d8e2ff",
+                      "primary-fixed-dim": "#bec6e0",
+                      "primary-container": "#131b2e",
+                      "secondary": "#735c00",
+                      "surface-tint": "#565e74",
+                      "on-surface-variant": "#45464d",
+                      "inverse-on-surface": "#eaf1ff",
+                      "error": "#ba1a1a",
+                      "on-background": "#0b1c30",
+                      "outline-variant": "#c6c6cd",
+                      "surface-container": "#e5eeff",
+                      "on-secondary-fixed": "#231b00",
+                      "surface-bright": "#f8f9ff",
+                      "surface": "#f8f9ff",
+                      "surface-container-lowest": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-error": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#dce9ff",
+                      "on-tertiary-fixed": "#001a42",
+                      "outline": "#76777d",
+                      "on-primary-fixed": "#131b2e",
+                      "surface-container-highest": "#d3e4fe",
+                      "on-primary-container": "#7c839b",
+                      "surface-dim": "#cbdbf5",
+                      "on-tertiary": "#ffffff",
+                      "primary": "#000000"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "base": "4px",
+                      "xl": "32px",
+                      "md": "16px",
+                      "gutter": "16px",
+                      "xs": "4px",
+                      "container-margin": "24px",
+                      "sm": "8px"
+              },
+              "fontFamily": {
+                      "body-sm": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "title-sm": ["Inter"],
+                      "mono-data": ["JetBrains Mono"],
+                      "body-md": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "label-caps": ["Inter"]
+              },
+              "fontSize": {
+                      "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                      "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "title-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "mono-data": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-surface dark:bg-surface text-primary dark:text-primary-fixed font-body-md text-body-md docked full-width top-0 border-b border-outline-variant dark:border-outline shadow-sm flex justify-between items-center w-full px-lg h-12 sticky top-0 z-50">
+<div class="flex items-center gap-xl">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">BeaconPanel Canary</span>
+<nav class="hidden md:flex items-center gap-md h-full">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container dark:hover:bg-surface-container-high transition-all cursor-pointer active:opacity-80 px-sm py-xs rounded" href="#">Operations</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container dark:hover:bg-surface-container-high transition-all cursor-pointer active:opacity-80 px-sm py-xs rounded" href="#">Editor</a>
+<a class="text-primary dark:text-secondary-container font-bold border-b-2 border-secondary-container pb-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-all cursor-pointer active:opacity-80 px-sm pt-xs mt-[6px]" href="#">Settings</a>
+</nav>
+</div>
+<div class="flex items-center gap-md">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-2 top-1/2 -translate-y-1/2 text-outline text-sm">search</span>
+<input class="bg-surface-container-low border border-outline-variant rounded-DEFAULT pl-8 pr-3 py-1 text-body-sm focus:outline-none focus:border-on-tertiary-container focus:ring-1 focus:ring-on-tertiary-container transition-all w-64" placeholder="Search..." type="text"/>
+</div>
+<button class="bg-primary text-on-primary hover:bg-on-tertiary-container transition-all cursor-pointer active:opacity-80 px-md py-1 rounded-DEFAULT font-label-caps text-label-caps">Deploy</button>
+<div class="flex items-center gap-sm text-on-surface-variant">
+<button class="hover:bg-surface-container p-1 rounded-full transition-colors"><span class="material-symbols-outlined">notifications</span></button>
+<button class="hover:bg-surface-container p-1 rounded-full transition-colors"><span class="material-symbols-outlined">account_circle</span></button>
+</div>
+</div>
+</header>
+<!-- Main Content Stage -->
+<main class="flex-grow flex p-lg gap-lg mx-auto w-full max-w-[1440px]">
+<!-- SideNav mapped to generic page intent (Settings - no SideNav needed per intent rules, but included if part of main app layout. Suppressing here to prioritize canvas as it's a focus screen, but since it's "Settings" tab, maybe it needs a sub-nav. Let's use a sub-nav pattern.) -->
+<aside class="w-64 hidden lg:flex flex-col gap-sm shrink-0">
+<div class="font-label-caps text-label-caps text-outline mb-sm px-sm">Preferences</div>
+<a class="flex items-center gap-sm px-sm py-2 bg-surface-container-high text-primary font-bold rounded-DEFAULT border-l-4 border-secondary-container" href="#"><span class="material-symbols-outlined text-sm">tune</span> General Settings</a>
+<a class="flex items-center gap-sm px-sm py-2 text-on-surface-variant hover:bg-surface-container rounded-DEFAULT transition-colors" href="#"><span class="material-symbols-outlined text-sm">filter_list</span> Saved Filters</a>
+<a class="flex items-center gap-sm px-sm py-2 text-on-surface-variant hover:bg-surface-container rounded-DEFAULT transition-colors" href="#"><span class="material-symbols-outlined text-sm">notifications_active</span> Notifications</a>
+</aside>
+<!-- Canvas -->
+<div class="flex-grow flex flex-col gap-xl">
+<header class="flex justify-between items-end border-b border-outline-variant pb-md">
+<div>
+<h1 class="font-display-lg text-display-lg text-primary">Settings and Preferences</h1>
+<p class="text-on-surface-variant font-body-md text-body-md mt-xs max-w-2xl">Manage your default views, interface density, auto-refresh intervals, and saved filter configurations.</p>
+</div>
+</header>
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-lg">
+<!-- Workflow Settings -->
+<section class="xl:col-span-2 flex flex-col gap-md">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg shadow-[0_2px_4px_rgba(0,0,0,0.02)]">
+<h2 class="font-title-sm text-title-sm text-primary mb-md flex items-center gap-sm"><span class="material-symbols-outlined text-on-tertiary-container">dashboard_customize</span> Workflow Configuration</h2>
+<div class="space-y-lg">
+<!-- Default View -->
+<div class="flex items-start justify-between border-b border-outline-variant pb-md last:border-0 last:pb-0">
+<div class="max-w-md">
+<label class="font-title-sm text-title-sm text-on-surface block mb-xs">Default Data View</label>
+<p class="text-on-surface-variant text-body-sm">Select the primary visualization format when loading operational datasets.</p>
+</div>
+<div class="flex bg-surface-container p-1 rounded-DEFAULT border border-outline-variant">
+<button class="px-md py-1 text-body-sm font-semibold rounded bg-surface-container-lowest shadow-sm text-primary">Table</button>
+<button class="px-md py-1 text-body-sm text-on-surface-variant hover:text-primary transition-colors">List</button>
+</div>
+</div>
+<!-- Interface Density -->
+<div class="flex items-start justify-between border-b border-outline-variant pb-md last:border-0 last:pb-0">
+<div class="max-w-md">
+<label class="font-title-sm text-title-sm text-on-surface block mb-xs">Interface Density</label>
+<p class="text-on-surface-variant text-body-sm">Control the padding and spatial arrangement of table cells and control panels.</p>
+</div>
+<select class="bg-surface-container-lowest border border-outline-variant rounded-DEFAULT px-md py-1 text-body-sm focus:border-on-tertiary-container focus:ring-1 focus:ring-on-tertiary-container outline-none min-w-[120px]">
+<option value="compact">Compact (High Density)</option>
+<option value="spacious">Spacious (Comfortable)</option>
+<option value="standard">Standard</option>
+</select>
+</div>
+<!-- Auto-refresh -->
+<div class="flex items-start justify-between">
+<div class="max-w-md">
+<label class="font-title-sm text-title-sm text-on-surface block mb-xs">Auto-refresh Interval</label>
+<p class="text-on-surface-variant text-body-sm">Determine how frequently live dashboards and operational logs fetch new data.</p>
+</div>
+<select class="bg-surface-container-lowest border border-outline-variant rounded-DEFAULT px-md py-1 text-body-sm focus:border-on-tertiary-container focus:ring-1 focus:ring-on-tertiary-container outline-none min-w-[120px]">
+<option value="off">Manual</option>
+<option value="15s">15 Seconds</option>
+<option selected="" value="30s">30 Seconds</option>
+<option value="60s">1 Minute</option>
+<option value="5m">5 Minutes</option>
+</select>
+</div>
+</div>
+</div>
+</section>
+<!-- Saved Filters Panel -->
+<section class="xl:col-span-1 flex flex-col gap-md">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg flex flex-col h-full shadow-[0_2px_4px_rgba(0,0,0,0.02)]">
+<div class="p-md border-b border-outline-variant flex justify-between items-center bg-surface-container-low rounded-t-lg">
+<h2 class="font-title-sm text-title-sm text-primary flex items-center gap-sm"><span class="material-symbols-outlined text-secondary-container">bookmarks</span> Saved Filters</h2>
+<button class="text-on-tertiary-container hover:text-primary transition-colors text-sm font-semibold flex items-center"><span class="material-symbols-outlined text-[18px]">add</span> New</button>
+</div>
+<div class="p-md flex-grow space-y-sm">
+<div class="group flex items-center justify-between p-sm hover:bg-surface-container rounded transition-colors border border-transparent hover:border-outline-variant cursor-default">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-sm">label</span>
+<div>
+<div class="text-body-sm font-semibold text-primary">High Latency Nodes</div>
+<div class="font-mono-data text-mono-data text-on-surface-variant">resp_time &gt; 500ms</div>
+</div>
+</div>
+<div class="opacity-0 group-hover:opacity-100 flex gap-xs transition-opacity">
+<button class="text-outline hover:text-primary"><span class="material-symbols-outlined text-[16px]">edit</span></button>
+<button class="text-outline hover:text-error"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+</div>
+</div>
+<div class="group flex items-center justify-between p-sm hover:bg-surface-container rounded transition-colors border border-transparent hover:border-outline-variant cursor-default">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-sm">label</span>
+<div>
+<div class="text-body-sm font-semibold text-primary">US-East Error Spikes</div>
+<div class="font-mono-data text-mono-data text-on-surface-variant">region:us-east AND status:5xx</div>
+</div>
+</div>
+<div class="opacity-0 group-hover:opacity-100 flex gap-xs transition-opacity">
+<button class="text-outline hover:text-primary"><span class="material-symbols-outlined text-[16px]">edit</span></button>
+<button class="text-outline hover:text-error"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Action Bar -->
+<div class="flex justify-end items-center gap-md pt-lg border-t border-outline-variant mt-auto">
+<button class="px-lg py-2 bg-surface-container-lowest border border-outline-variant text-primary hover:bg-surface-container transition-colors rounded-DEFAULT font-label-caps text-label-caps">Reset to Defaults</button>
+<button class="px-lg py-2 bg-primary text-on-primary hover:bg-on-tertiary-container transition-colors rounded-DEFAULT font-label-caps text-label-caps flex items-center gap-sm" id="savePreferencesBtn">
+<span class="material-symbols-outlined text-sm">save</span> Save Preferences
+                </button>
+</div>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest text-on-surface-variant dark:text-outline font-mono-data text-mono-data docked full-width bottom-0 border-t border-outline-variant flat no shadows fixed bottom-0 w-full flex justify-between items-center px-lg py-1 z-30">
+<div class="font-label-caps text-label-caps text-primary">© 2024 BeaconPanel Canary | System v2.4.1</div>
+<div class="flex gap-lg">
+<span class="text-on-surface-variant hover:text-primary transition-colors opacity-100 cursor-default">Connectivity: Optimal</span>
+<span class="text-on-surface-variant hover:text-primary transition-colors opacity-100 cursor-default">Uptime: 99.9%</span>
+</div>
+</footer>
+<!-- Toast Notification (Hidden by default) -->
+<div class="fixed bottom-16 right-lg bg-inverse-surface text-inverse-on-surface px-md py-sm rounded-DEFAULT shadow-[0_12px_24px_-4px_rgba(0,0,0,0.1)] flex items-center gap-sm transform translate-y-10 opacity-0 transition-all duration-300 z-50 pointer-events-none" id="toastNotification">
+<span class="material-symbols-outlined text-secondary-container icon-fill">check_circle</span>
+<span class="font-body-sm text-body-sm">Settings saved successfully.</span>
+</div>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const saveBtn = document.getElementById('savePreferencesBtn');
+            const toast = document.getElementById('toastNotification');
+            let toastTimeout;
+
+            saveBtn.addEventListener('click', () => {
+                // Show toast
+                toast.classList.remove('translate-y-10', 'opacity-0');
+                toast.classList.add('translate-y-0', 'opacity-100');
+                
+                // Clear existing timeout
+                if (toastTimeout) clearTimeout(toastTimeout);
+                
+                // Hide toast after 3 seconds
+                toastTimeout = setTimeout(() => {
+                    toast.classList.remove('translate-y-0', 'opacity-100');
+                    toast.classList.add('translate-y-10', 'opacity-0');
+                }, 3000);
+            });
+        });
+    </script>
+</body></html>

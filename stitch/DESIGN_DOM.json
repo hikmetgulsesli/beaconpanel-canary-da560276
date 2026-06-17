@@ -1,0 +1,2546 @@
+{
+  "generatedAt": "2026-06-17T01:43:14.040Z",
+  "screenCount": 4,
+  "screens": {
+    "17758b1efe904bebb9432e34bdec8408": {
+      "screenId": "17758b1efe904bebb9432e34bdec8408",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "block",
+          "classes": [
+            "bg-surface",
+            "text-primary",
+            "font-body-md",
+            "text-body-md",
+            "docked",
+            "full-width",
+            "top-0",
+            "border-b",
+            "border-outline-variant",
+            "shadow-sm"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-grow",
+            "flex",
+            "items-center",
+            "justify-center",
+            "p-lg",
+            "relative",
+            "overflow-hidden",
+            "grid-pattern"
+          ],
+          "childCount": 6
+        },
+        {
+          "tag": "footer",
+          "layout": "block",
+          "classes": [
+            "bg-surface-container-lowest",
+            "text-on-surface-variant",
+            "font-mono-data",
+            "text-mono-data",
+            "docked",
+            "full-width",
+            "bottom-0",
+            "border-t",
+            "border-outline-variant",
+            "flat"
+          ],
+          "childCount": 2
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Deploy",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary",
+            "rounded-lg",
+            "px-md",
+            "py-xs",
+            "font-title-sm",
+            "text-title-sm",
+            "hover:opacity-90",
+            "transition-opacity"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Retry Connection",
+          "classes": [
+            "bg-primary",
+            "text-on-primary",
+            "font-title-sm",
+            "text-title-sm",
+            "px-lg",
+            "py-sm",
+            "rounded-lg",
+            "hover:opacity-90",
+            "transition-opacity",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm"
+          ],
+          "icon": "refresh",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Create First Record",
+          "classes": [
+            "bg-surface-container-lowest",
+            "text-primary",
+            "font-title-sm",
+            "text-title-sm",
+            "px-lg",
+            "py-sm",
+            "rounded-lg",
+            "border",
+            "border-outline-variant",
+            "hover:bg-surface-container-low",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 BeaconPanel Canary | System v2.4.1",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Connectivity: Optimal Uptime: 99.9%",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Operations",
+          "href": "#",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Editor",
+          "href": "#",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Settings",
+          "href": "#",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Clear all filters",
+          "href": "#",
+          "classes": [
+            "text-on-tertiary-container",
+            "hover:underline",
+            "font-semibold",
+            "cursor-pointer"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "notifications",
+        "account_circle",
+        "cloud_off",
+        "refresh",
+        "add"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "surface-variant": "#d3e4fe",
+        "tertiary-fixed-dim": "#adc6ff",
+        "on-tertiary-container": "#3980f4",
+        "primary-fixed": "#dae2fd",
+        "tertiary": "#000000",
+        "on-secondary-fixed-variant": "#574500",
+        "on-secondary": "#ffffff",
+        "on-surface": "#0b1c30",
+        "inverse-surface": "#213145",
+        "secondary-fixed": "#ffe083",
+        "inverse-primary": "#bec6e0",
+        "tertiary-container": "#001a42",
+        "secondary-container": "#fed01b",
+        "background": "#f8f9ff",
+        "on-tertiary-fixed-variant": "#004395",
+        "on-secondary-container": "#6f5900",
+        "surface-container-low": "#eff4ff",
+        "secondary-fixed-dim": "#eec200",
+        "on-error-container": "#93000a",
+        "on-primary-fixed-variant": "#3f465c",
+        "tertiary-fixed": "#d8e2ff",
+        "primary-fixed-dim": "#bec6e0",
+        "primary-container": "#131b2e",
+        "secondary": "#735c00",
+        "surface-tint": "#565e74",
+        "on-surface-variant": "#45464d",
+        "inverse-on-surface": "#eaf1ff",
+        "error": "#ba1a1a",
+        "on-background": "#0b1c30",
+        "outline-variant": "#c6c6cd",
+        "surface-container": "#e5eeff",
+        "on-secondary-fixed": "#231b00",
+        "surface-bright": "#f8f9ff",
+        "surface": "#f8f9ff",
+        "surface-container-lowest": "#ffffff",
+        "error-container": "#ffdad6",
+        "on-error": "#ffffff",
+        "on-primary": "#ffffff",
+        "surface-container-high": "#dce9ff",
+        "on-tertiary-fixed": "#001a42",
+        "outline": "#76777d",
+        "on-primary-fixed": "#131b2e",
+        "surface-container-highest": "#d3e4fe",
+        "on-primary-container": "#7c839b",
+        "surface-dim": "#cbdbf5",
+        "on-tertiary": "#ffffff",
+        "primary": "#000000"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Editor",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Settings",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Clear all filters",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Deploy",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Retry Connection",
+          "icon": "refresh",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Create First Record",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 BeaconPanel Canary | System v2.4.1",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Connectivity: Optimal Uptime: 99.9%",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Editor",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Settings",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 BeaconPanel Canary | System v2.4.1",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Connectivity: Optimal Uptime: 99.9%",
+          "icon": null,
+          "active": false
+        }
+      ],
+      "title": "Empty and Error Recovery - BeaconPanel Canary"
+    },
+    "8501fa187a9a4641b34dd4e59d180d81": {
+      "screenId": "8501fa187a9a4641b34dd4e59d180d81",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "aside",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-full",
+            "w-60",
+            "bg-primary-container",
+            "shadow-md",
+            "flex",
+            "flex-col",
+            "z-40"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg",
+            "h-12",
+            "sticky",
+            "top-0",
+            "z-50",
+            "bg-surface"
+          ],
+          "childCount": 5
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "overflow-y-auto",
+            "bg-background",
+            "p-container-margin",
+            "flex",
+            "flex-col",
+            "gap-lg",
+            "pb-xl"
+          ],
+          "childCount": 29
+        },
+        {
+          "tag": "footer",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "bottom-0",
+            "w-full",
+            "flex",
+            "justify-between",
+            "items-center",
+            "px-lg",
+            "py-1",
+            "z-30",
+            "bg-surface-container-lowest"
+          ],
+          "childCount": 2
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "New Task",
+          "classes": [
+            "w-full",
+            "bg-secondary-container",
+            "text-on-secondary-container",
+            "py-sm",
+            "rounded",
+            "font-title-sm",
+            "text-title-sm",
+            "shadow-sm",
+            "hover:opacity-90",
+            "transition-opacity",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Deploy",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary",
+            "px-md",
+            "py-xs",
+            "rounded",
+            "hover:bg-surface-tint",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80",
+            "flex",
+            "items-center",
+            "justify-center",
+            "p-xs"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "cursor-pointer",
+            "active:opacity-80",
+            "flex",
+            "items-center",
+            "justify-center",
+            "p-xs"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Retry",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "text-on-tertiary-container",
+            "hover:text-on-tertiary-fixed-variant",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs",
+            "uppercase"
+          ],
+          "icon": "refresh",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Filter",
+          "classes": [
+            "bg-surface",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "px-md",
+            "py-xs",
+            "rounded",
+            "hover:bg-surface-container-low",
+            "transition-colors",
+            "font-body-sm",
+            "text-body-sm",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "filter_list",
+          "action": "search",
+          "expectedBehavior": "filter/search visible results from input/query"
+        },
+        {
+          "kind": "button",
+          "label": "New Record",
+          "classes": [
+            "bg-on-tertiary-container",
+            "text-on-tertiary",
+            "px-md",
+            "py-xs",
+            "rounded",
+            "hover:opacity-90",
+            "transition-opacity",
+            "font-title-sm",
+            "text-title-sm",
+            "flex",
+            "items-center",
+            "gap-xs",
+            "shadow-sm"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Edit",
+          "classes": [
+            "text-on-tertiary-container",
+            "hover:text-on-tertiary-fixed-variant",
+            "p-xs"
+          ],
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Delete",
+          "classes": [
+            "text-error",
+            "hover:text-on-error-container",
+            "p-xs"
+          ],
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_left",
+          "classes": [
+            "p-xs",
+            "hover:bg-surface-container",
+            "rounded",
+            "transition-colors",
+            "disabled:opacity-50"
+          ],
+          "icon": "chevron_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_right",
+          "classes": [
+            "p-xs",
+            "hover:bg-surface-container",
+            "rounded",
+            "transition-colors"
+          ],
+          "icon": "chevron_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 BeaconPanel Canary | System v2.4.1",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Connectivity: Optimal Uptime: 99.9%",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search by ID, Name, or IP...",
+          "placeholder": "Search by ID, Name, or IP...",
+          "name": "ACT_SEARCH_RECORDS",
+          "classes": [
+            "w-full",
+            "bg-surface-bright",
+            "border",
+            "border-outline-variant",
+            "rounded",
+            "pl-[32px]",
+            "pr-sm",
+            "py-xs",
+            "font-body-sm",
+            "text-body-sm",
+            "text-on-surface",
+            "placeholder:text-outline",
+            "focus:border-on-tertiary-container",
+            "focus:ring-1",
+            "focus:ring-on-tertiary-container",
+            "transition-shadow",
+            "outline-none"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "checkbox",
+          "label": "checkbox",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "rounded",
+            "border-outline-variant",
+            "text-on-tertiary-container",
+            "focus:ring-on-tertiary-container"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Assets",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "inventory_2",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Logs",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "terminal",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Network",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "hub",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Security",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "shield",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Sign Out",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "add",
+        "dashboard",
+        "terminal",
+        "hub",
+        "shield",
+        "help",
+        "logout",
+        "notifications",
+        "account_circle",
+        "sync",
+        "refresh",
+        "database",
+        "warning",
+        "stacked_line_chart",
+        "search",
+        "filter_list",
+        "arrow_downward",
+        "edit",
+        "delete",
+        "chevron_left",
+        "chevron_right"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "surface-variant": "#d3e4fe",
+        "tertiary-fixed-dim": "#adc6ff",
+        "on-tertiary-container": "#3980f4",
+        "primary-fixed": "#dae2fd",
+        "tertiary": "#000000",
+        "on-secondary-fixed-variant": "#574500",
+        "on-secondary": "#ffffff",
+        "on-surface": "#0b1c30",
+        "inverse-surface": "#213145",
+        "secondary-fixed": "#ffe083",
+        "inverse-primary": "#bec6e0",
+        "tertiary-container": "#001a42",
+        "secondary-container": "#fed01b",
+        "background": "#f8f9ff",
+        "on-tertiary-fixed-variant": "#004395",
+        "on-secondary-container": "#6f5900",
+        "surface-container-low": "#eff4ff",
+        "secondary-fixed-dim": "#eec200",
+        "on-error-container": "#93000a",
+        "on-primary-fixed-variant": "#3f465c",
+        "tertiary-fixed": "#d8e2ff",
+        "primary-fixed-dim": "#bec6e0",
+        "primary-container": "#131b2e",
+        "secondary": "#735c00",
+        "surface-tint": "#565e74",
+        "on-surface-variant": "#45464d",
+        "inverse-on-surface": "#eaf1ff",
+        "error": "#ba1a1a",
+        "on-background": "#0b1c30",
+        "outline-variant": "#c6c6cd",
+        "surface-container": "#e5eeff",
+        "on-secondary-fixed": "#231b00",
+        "surface-bright": "#f8f9ff",
+        "surface": "#f8f9ff",
+        "surface-container-lowest": "#ffffff",
+        "error-container": "#ffdad6",
+        "on-error": "#ffffff",
+        "on-primary": "#ffffff",
+        "surface-container-high": "#dce9ff",
+        "on-tertiary-fixed": "#001a42",
+        "outline": "#76777d",
+        "on-primary-fixed": "#131b2e",
+        "surface-container-highest": "#d3e4fe",
+        "on-primary-container": "#7c839b",
+        "surface-dim": "#cbdbf5",
+        "on-tertiary": "#ffffff",
+        "primary": "#000000"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Assets",
+          "icon": "inventory_2",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Logs",
+          "icon": "terminal",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Network",
+          "icon": "hub",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Security",
+          "icon": "shield",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Sign Out",
+          "icon": "logout",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "New Task",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Deploy",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Retry",
+          "icon": "refresh",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Filter",
+          "icon": "filter_list",
+          "action": "search",
+          "expectedBehavior": "filter/search visible results from input/query"
+        },
+        {
+          "kind": "button",
+          "label": "New Record",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Edit",
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Delete",
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_left",
+          "icon": "chevron_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_right",
+          "icon": "chevron_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 BeaconPanel Canary | System v2.4.1",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Connectivity: Optimal Uptime: 99.9%",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search by ID, Name, or IP...",
+          "type": "text",
+          "placeholder": "Search by ID, Name, or IP...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "checkbox",
+          "type": "checkbox",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Assets",
+          "icon": "inventory_2",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Logs",
+          "icon": "terminal",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Network",
+          "icon": "hub",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Security",
+          "icon": "shield",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 BeaconPanel Canary | System v2.4.1",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Connectivity: Optimal Uptime: 99.9%",
+          "icon": null,
+          "active": true
+        }
+      ],
+      "title": "Record Operations - BeaconPanel Canary"
+    },
+    "8c4ac919c6764145920936ac682c4c28": {
+      "screenId": "8c4ac919c6764145920936ac682c4c28",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "block",
+          "classes": [
+            "bg-surface",
+            "dark:bg-surface",
+            "text-primary",
+            "dark:text-primary-fixed",
+            "font-body-md",
+            "text-body-md",
+            "docked",
+            "full-width",
+            "top-0",
+            "border-b"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-grow",
+            "flex",
+            "p-lg",
+            "gap-lg",
+            "mx-auto",
+            "w-full",
+            "max-w-[1440px]"
+          ],
+          "childCount": 31
+        },
+        {
+          "tag": "footer",
+          "layout": "block",
+          "classes": [
+            "bg-surface-container-lowest",
+            "dark:bg-surface-container-lowest",
+            "text-on-surface-variant",
+            "dark:text-outline",
+            "font-mono-data",
+            "text-mono-data",
+            "docked",
+            "full-width",
+            "bottom-0",
+            "border-t"
+          ],
+          "childCount": 2
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Deploy",
+          "classes": [
+            "bg-primary",
+            "text-on-primary",
+            "hover:bg-on-tertiary-container",
+            "transition-all",
+            "cursor-pointer",
+            "active:opacity-80",
+            "px-md",
+            "py-1",
+            "rounded-DEFAULT",
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "hover:bg-surface-container",
+            "p-1",
+            "rounded-full",
+            "transition-colors"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "hover:bg-surface-container",
+            "p-1",
+            "rounded-full",
+            "transition-colors"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Table",
+          "classes": [
+            "px-md",
+            "py-1",
+            "text-body-sm",
+            "font-semibold",
+            "rounded",
+            "bg-surface-container-lowest",
+            "shadow-sm",
+            "text-primary"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "List",
+          "classes": [
+            "px-md",
+            "py-1",
+            "text-body-sm",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "New",
+          "classes": [
+            "text-on-tertiary-container",
+            "hover:text-primary",
+            "transition-colors",
+            "text-sm",
+            "font-semibold",
+            "flex",
+            "items-center"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "classes": [
+            "text-outline",
+            "hover:text-primary"
+          ],
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "delete",
+          "classes": [
+            "text-outline",
+            "hover:text-error"
+          ],
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "Reset to Defaults",
+          "classes": [
+            "px-lg",
+            "py-2",
+            "bg-surface-container-lowest",
+            "border",
+            "border-outline-variant",
+            "text-primary",
+            "hover:bg-surface-container",
+            "transition-colors",
+            "rounded-DEFAULT",
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": null,
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "Preferences",
+          "classes": [
+            "px-lg",
+            "py-2",
+            "bg-primary",
+            "text-on-primary",
+            "hover:bg-on-tertiary-container",
+            "transition-colors",
+            "rounded-DEFAULT",
+            "font-label-caps",
+            "text-label-caps",
+            "flex",
+            "items-center",
+            "gap-sm"
+          ],
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 BeaconPanel Canary | System v2.4.1",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Connectivity: Optimal Uptime: 99.9%",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search...",
+          "placeholder": "Search...",
+          "name": "",
+          "classes": [
+            "bg-surface-container-low",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "pl-8",
+            "pr-3",
+            "py-1",
+            "text-body-sm",
+            "focus:outline-none",
+            "focus:border-on-tertiary-container",
+            "focus:ring-1",
+            "focus:ring-on-tertiary-container",
+            "transition-all",
+            "w-64"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "select",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "bg-surface-container-lowest",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "px-md",
+            "py-1",
+            "text-body-sm",
+            "focus:border-on-tertiary-container",
+            "focus:ring-1",
+            "focus:ring-on-tertiary-container",
+            "outline-none",
+            "min-w-[120px]"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Operations",
+          "href": "#",
+          "classes": [
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "hover:bg-surface-container",
+            "dark:hover:bg-surface-container-high",
+            "transition-all",
+            "cursor-pointer",
+            "active:opacity-80",
+            "px-sm",
+            "py-xs",
+            "rounded"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Editor",
+          "href": "#",
+          "classes": [
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "hover:bg-surface-container",
+            "dark:hover:bg-surface-container-high",
+            "transition-all",
+            "cursor-pointer",
+            "active:opacity-80",
+            "px-sm",
+            "py-xs",
+            "rounded"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Settings",
+          "href": "#",
+          "classes": [
+            "text-primary",
+            "dark:text-secondary-container",
+            "font-bold",
+            "border-b-2",
+            "border-secondary-container",
+            "pb-1",
+            "hover:bg-surface-container",
+            "dark:hover:bg-surface-container-high",
+            "transition-all",
+            "cursor-pointer",
+            "active:opacity-80",
+            "px-sm",
+            "pt-xs",
+            "mt-[6px]"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "General Settings",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-sm"
+          ],
+          "icon": "tune",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Saved Filters",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-sm"
+          ],
+          "icon": "filter_list",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Notifications",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-sm"
+          ],
+          "icon": "notifications_active",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "search",
+        "notifications",
+        "account_circle",
+        "tune",
+        "filter_list",
+        "notifications_active",
+        "dashboard_customize",
+        "bookmarks",
+        "add",
+        "label",
+        "edit",
+        "delete",
+        "save",
+        "check_circle"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "surface-variant": "#d3e4fe",
+        "tertiary-fixed-dim": "#adc6ff",
+        "on-tertiary-container": "#3980f4",
+        "primary-fixed": "#dae2fd",
+        "tertiary": "#000000",
+        "on-secondary-fixed-variant": "#574500",
+        "on-secondary": "#ffffff",
+        "on-surface": "#0b1c30",
+        "inverse-surface": "#213145",
+        "secondary-fixed": "#ffe083",
+        "inverse-primary": "#bec6e0",
+        "tertiary-container": "#001a42",
+        "secondary-container": "#fed01b",
+        "background": "#f8f9ff",
+        "on-tertiary-fixed-variant": "#004395",
+        "on-secondary-container": "#6f5900",
+        "surface-container-low": "#eff4ff",
+        "secondary-fixed-dim": "#eec200",
+        "on-error-container": "#93000a",
+        "on-primary-fixed-variant": "#3f465c",
+        "tertiary-fixed": "#d8e2ff",
+        "primary-fixed-dim": "#bec6e0",
+        "primary-container": "#131b2e",
+        "secondary": "#735c00",
+        "surface-tint": "#565e74",
+        "on-surface-variant": "#45464d",
+        "inverse-on-surface": "#eaf1ff",
+        "error": "#ba1a1a",
+        "on-background": "#0b1c30",
+        "outline-variant": "#c6c6cd",
+        "surface-container": "#e5eeff",
+        "on-secondary-fixed": "#231b00",
+        "surface-bright": "#f8f9ff",
+        "surface": "#f8f9ff",
+        "surface-container-lowest": "#ffffff",
+        "error-container": "#ffdad6",
+        "on-error": "#ffffff",
+        "on-primary": "#ffffff",
+        "surface-container-high": "#dce9ff",
+        "on-tertiary-fixed": "#001a42",
+        "outline": "#76777d",
+        "on-primary-fixed": "#131b2e",
+        "surface-container-highest": "#d3e4fe",
+        "on-primary-container": "#7c839b",
+        "surface-dim": "#cbdbf5",
+        "on-tertiary": "#ffffff",
+        "primary": "#000000"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Editor",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Settings",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "General Settings",
+          "icon": "tune",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Saved Filters",
+          "icon": "filter_list",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Notifications",
+          "icon": "notifications_active",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Deploy",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Table",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "List",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "New",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "delete",
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "Reset to Defaults",
+          "icon": null,
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "Preferences",
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 BeaconPanel Canary | System v2.4.1",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Connectivity: Optimal Uptime: 99.9%",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search...",
+          "type": "text",
+          "placeholder": "Search...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "select",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Editor",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Settings",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 BeaconPanel Canary | System v2.4.1",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Connectivity: Optimal Uptime: 99.9%",
+          "icon": null,
+          "active": true
+        }
+      ],
+      "title": "Settings and Preferences - BeaconPanel Canary"
+    },
+    "bee0ff72b21e4b0fa1c84957369337c5": {
+      "screenId": "bee0ff72b21e4b0fa1c84957369337c5",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "absolute",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "bg-primary-container",
+            "dark:bg-tertiary-container",
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-full",
+            "w-60",
+            "bg-primary-container"
+          ],
+          "childCount": 6
+        },
+        {
+          "tag": "header",
+          "layout": "block",
+          "classes": [
+            "bg-surface",
+            "dark:bg-surface",
+            "font-body-md",
+            "text-body-md",
+            "docked",
+            "full-width",
+            "top-0",
+            "border-b",
+            "border-outline-variant",
+            "dark:border-outline"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "p-lg",
+            "md:p-xl",
+            "overflow-x-hidden"
+          ],
+          "childCount": 22
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "New Task",
+          "classes": [
+            "w-full",
+            "bg-on-tertiary-container",
+            "text-on-primary",
+            "font-label-caps",
+            "text-label-caps",
+            "py-sm",
+            "px-md",
+            "rounded",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-xs",
+            "hover:bg-on-tertiary-fixed-variant",
+            "transition-colors"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "p-1",
+            "rounded",
+            "hover:bg-surface-container"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "p-1",
+            "rounded",
+            "hover:bg-surface-container"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Deploy",
+          "classes": [
+            "ml-sm",
+            "bg-primary",
+            "text-on-primary",
+            "px-md",
+            "py-xs",
+            "rounded",
+            "font-label-caps",
+            "text-label-caps",
+            "hover:bg-inverse-surface",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Cancel",
+          "classes": [
+            "px-md",
+            "py-sm",
+            "border",
+            "border-outline-variant",
+            "bg-surface-container-lowest",
+            "text-on-surface",
+            "rounded",
+            "font-label-caps",
+            "text-label-caps",
+            "hover:bg-surface-container",
+            "transition-colors",
+            "shadow-sm"
+          ],
+          "icon": null,
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Changes",
+          "classes": [
+            "px-md",
+            "py-sm",
+            "bg-primary",
+            "text-on-primary",
+            "rounded",
+            "font-label-caps",
+            "text-label-caps",
+            "hover:bg-inverse-surface",
+            "transition-colors",
+            "shadow-sm",
+            "flex",
+            "items-center",
+            "gap-2"
+          ],
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "person",
+          "classes": [],
+          "icon": "person",
+          "action": "navigate",
+          "expectedRoute": "/profile",
+          "routeInferred": true,
+          "expectedBehavior": "navigate:/profile"
+        },
+        {
+          "kind": "button",
+          "label": "Operator Node Active Session",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search...",
+          "placeholder": "Search...",
+          "name": "",
+          "classes": [
+            "bg-surface-container",
+            "text-on-surface",
+            "text-body-sm",
+            "font-body-sm",
+            "border",
+            "border-outline-variant",
+            "rounded",
+            "px-md",
+            "py-xs",
+            "pl-8",
+            "focus:border-on-tertiary-container",
+            "focus:ring-1",
+            "focus:ring-on-tertiary-container",
+            "outline-none",
+            "w-48",
+            "transition-all",
+            "shadow-[inset_0_1px_2px_rgba(0,0,0,0.05)]"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "e.g. SRV-0982-ALPHA",
+          "placeholder": "e.g. SRV-0982-ALPHA",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-error-container/10",
+            "text-on-surface",
+            "border-error",
+            "text-body-md",
+            "font-body-md",
+            "rounded",
+            "px-sm",
+            "py-2",
+            "focus:border-error",
+            "focus:ring-1",
+            "focus:ring-error",
+            "outline-none",
+            "transition-all",
+            "shadow-[inset_0_1px_2px_rgba(0,0,0,0.05)]"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "textarea",
+          "label": "Enter detailed operational context...",
+          "placeholder": "Enter detailed operational context...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "text-body-md",
+            "font-body-md",
+            "rounded",
+            "px-sm",
+            "py-2",
+            "focus:border-on-tertiary-container",
+            "focus:ring-1",
+            "focus:ring-on-tertiary-container",
+            "focus:shadow-[0_0_0_2px_rgba(57,128,244,0.1)]",
+            "outline-none",
+            "transition-all",
+            "shadow-[inset_0_1px_2px_rgba(0,0,0,0.05)]"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "select",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "appearance-none",
+            "bg-surface",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "text-body-md",
+            "font-body-md",
+            "rounded",
+            "px-sm",
+            "py-2",
+            "pr-8",
+            "focus:border-on-tertiary-container",
+            "focus:ring-1",
+            "focus:ring-on-tertiary-container",
+            "outline-none",
+            "shadow-[inset_0_1px_2px_rgba(0,0,0,0.05)]",
+            "cursor-pointer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "radio",
+          "label": "priority",
+          "placeholder": "",
+          "name": "priority",
+          "classes": [
+            "text-error",
+            "border-outline-variant",
+            "focus:ring-error",
+            "w-4",
+            "h-4",
+            "cursor-pointer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Add tag...",
+          "placeholder": "Add tag...",
+          "name": "",
+          "classes": [
+            "flex-1",
+            "bg-transparent",
+            "border-none",
+            "focus:ring-0",
+            "text-body-sm",
+            "font-body-sm",
+            "text-on-surface",
+            "min-w-[100px]",
+            "outline-none"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Assets",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "inventory_2",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Logs",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "terminal",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Network",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "hub",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Security",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "shield",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Sign Out",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Operations",
+          "href": "#",
+          "classes": [
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "hover:bg-surface-container",
+            "dark:hover:bg-surface-container-high",
+            "transition-all",
+            "cursor-pointer",
+            "active:opacity-80",
+            "pb-3"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Editor",
+          "href": "#",
+          "classes": [
+            "text-primary",
+            "dark:text-secondary-container",
+            "font-bold",
+            "border-b-2",
+            "border-secondary-container",
+            "pb-3"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Settings",
+          "href": "#",
+          "classes": [
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "hover:bg-surface-container",
+            "dark:hover:bg-surface-container-high",
+            "transition-all",
+            "cursor-pointer",
+            "active:opacity-80",
+            "pb-3"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "arrow_back",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-[18px]"
+          ],
+          "icon": "arrow_back",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "person",
+        "dashboard",
+        "terminal",
+        "hub",
+        "shield",
+        "add",
+        "help",
+        "logout",
+        "search",
+        "notifications",
+        "account_circle",
+        "arrow_back",
+        "save",
+        "error",
+        "expand_more",
+        "priority_high",
+        "close",
+        "info"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "surface-variant": "#d3e4fe",
+        "tertiary-fixed-dim": "#adc6ff",
+        "on-tertiary-container": "#3980f4",
+        "primary-fixed": "#dae2fd",
+        "tertiary": "#000000",
+        "on-secondary-fixed-variant": "#574500",
+        "on-secondary": "#ffffff",
+        "on-surface": "#0b1c30",
+        "inverse-surface": "#213145",
+        "secondary-fixed": "#ffe083",
+        "inverse-primary": "#bec6e0",
+        "tertiary-container": "#001a42",
+        "secondary-container": "#fed01b",
+        "background": "#f8f9ff",
+        "on-tertiary-fixed-variant": "#004395",
+        "on-secondary-container": "#6f5900",
+        "surface-container-low": "#eff4ff",
+        "secondary-fixed-dim": "#eec200",
+        "on-error-container": "#93000a",
+        "on-primary-fixed-variant": "#3f465c",
+        "tertiary-fixed": "#d8e2ff",
+        "primary-fixed-dim": "#bec6e0",
+        "primary-container": "#131b2e",
+        "secondary": "#735c00",
+        "surface-tint": "#565e74",
+        "on-surface-variant": "#45464d",
+        "inverse-on-surface": "#eaf1ff",
+        "error": "#ba1a1a",
+        "on-background": "#0b1c30",
+        "outline-variant": "#c6c6cd",
+        "surface-container": "#e5eeff",
+        "on-secondary-fixed": "#231b00",
+        "surface-bright": "#f8f9ff",
+        "surface": "#f8f9ff",
+        "surface-container-lowest": "#ffffff",
+        "error-container": "#ffdad6",
+        "on-error": "#ffffff",
+        "on-primary": "#ffffff",
+        "surface-container-high": "#dce9ff",
+        "on-tertiary-fixed": "#001a42",
+        "outline": "#76777d",
+        "on-primary-fixed": "#131b2e",
+        "surface-container-highest": "#d3e4fe",
+        "on-primary-container": "#7c839b",
+        "surface-dim": "#cbdbf5",
+        "on-tertiary": "#ffffff",
+        "primary": "#000000"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Assets",
+          "icon": "inventory_2",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Logs",
+          "icon": "terminal",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Network",
+          "icon": "hub",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Security",
+          "icon": "shield",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Sign Out",
+          "icon": "logout",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Editor",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Settings",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "arrow_back",
+          "icon": "arrow_back",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "New Task",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Deploy",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Cancel",
+          "icon": null,
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Changes",
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "person",
+          "icon": "person",
+          "action": "navigate",
+          "route": "/profile",
+          "expectedBehavior": "navigate:/profile"
+        },
+        {
+          "kind": "button",
+          "label": "Operator Node Active Session",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search...",
+          "type": "text",
+          "placeholder": "Search...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "e.g. SRV-0982-ALPHA",
+          "type": "text",
+          "placeholder": "e.g. SRV-0982-ALPHA",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "Enter detailed operational context...",
+          "type": "textarea",
+          "placeholder": "Enter detailed operational context...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "select",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "priority",
+          "type": "radio",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "Add tag...",
+          "type": "text",
+          "placeholder": "Add tag...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "person",
+          "icon": "person",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "Operator Node Active Session",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Assets",
+          "icon": "inventory_2",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Logs",
+          "icon": "terminal",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Network",
+          "icon": "hub",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Security",
+          "icon": "shield",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "New Task",
+          "icon": "add",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Sign Out",
+          "icon": "logout",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Editor",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Settings",
+          "icon": null,
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Record Editor - BeaconPanel Canary"
+    }
+  }
+}

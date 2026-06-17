@@ -1,0 +1,38 @@
+[
+  {
+    "screenId": "17758b1efe904bebb9432e34bdec8408",
+    "name": "Empty and Error Recovery - BeaconPanel Canary",
+    "type": "error",
+    "description": "Empty and Error Recovery - BeaconPanel Canary screen",
+    "surfaceIds": [
+      "SURF_EMPTY_AND_ERROR_RECOVERY"
+    ]
+  },
+  {
+    "screenId": "bee0ff72b21e4b0fa1c84957369337c5",
+    "name": "Record Editor - BeaconPanel Canary",
+    "type": "form",
+    "description": "Record Editor - BeaconPanel Canary screen",
+    "surfaceIds": [
+      "SURF_RECORD_EDITOR"
+    ]
+  },
+  {
+    "screenId": "8c4ac919c6764145920936ac682c4c28",
+    "name": "Settings and Preferences - BeaconPanel Canary",
+    "type": "settings",
+    "description": "Settings and Preferences - BeaconPanel Canary screen",
+    "surfaceIds": [
+      "SURF_SETTINGS_AND_PREFERENCES"
+    ]
+  },
+  {
+    "screenId": "8501fa187a9a4641b34dd4e59d180d81",
+    "name": "Record Operations - BeaconPanel Canary",
+    "type": "app-screen",
+    "description": "Record Operations - BeaconPanel Canary screen",
+    "surfaceIds": [
+      "SURF_RECORD_OPERATIONS"
+    ]
+  }
+]
